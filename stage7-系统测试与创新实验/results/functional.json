@@ -1,0 +1,276 @@
+{
+  "ads": {
+    "dau_trend": 24,
+    "funnel": 24,
+    "hour_heatmap": 284,
+    "category_share": 32317,
+    "item_topn": 154
+  },
+  "json_files": 16,
+  "daily": {
+    "2017-09-11": {
+      "dau": 1,
+      "paying_user_cnt": 0,
+      "order_cnt": 0,
+      "action_cnt": 1,
+      "pv_cnt": 1,
+      "cart_cnt": 0,
+      "fav_cnt": 0,
+      "buy_cnt": 0,
+      "gmv": 0.0
+    },
+    "2017-11-06": {
+      "dau": 1,
+      "paying_user_cnt": 0,
+      "order_cnt": 0,
+      "action_cnt": 1,
+      "pv_cnt": 1,
+      "cart_cnt": 0,
+      "fav_cnt": 0,
+      "buy_cnt": 0,
+      "gmv": 0.0
+    },
+    "2017-11-10": {
+      "dau": 1,
+      "paying_user_cnt": 0,
+      "order_cnt": 0,
+      "action_cnt": 1,
+      "pv_cnt": 1,
+      "cart_cnt": 0,
+      "fav_cnt": 0,
+      "buy_cnt": 0,
+      "gmv": 0.0
+    },
+    "2017-11-12": {
+      "dau": 2,
+      "paying_user_cnt": 0,
+      "order_cnt": 0,
+      "action_cnt": 2,
+      "pv_cnt": 2,
+      "cart_cnt": 0,
+      "fav_cnt": 0,
+      "buy_cnt": 0,
+      "gmv": 0.0
+    },
+    "2017-11-13": {
+      "dau": 1,
+      "paying_user_cnt": 0,
+      "order_cnt": 0,
+      "action_cnt": 1,
+      "pv_cnt": 1,
+      "cart_cnt": 0,
+      "fav_cnt": 0,
+      "buy_cnt": 0,
+      "gmv": 0.0
+    },
+    "2017-11-14": {
+      "dau": 1,
+      "paying_user_cnt": 0,
+      "order_cnt": 0,
+      "action_cnt": 1,
+      "pv_cnt": 1,
+      "cart_cnt": 0,
+      "fav_cnt": 0,
+      "buy_cnt": 0,
+      "gmv": 0.0
+    },
+    "2017-11-16": {
+      "dau": 2,
+      "paying_user_cnt": 0,
+      "order_cnt": 0,
+      "action_cnt": 2,
+      "pv_cnt": 2,
+      "cart_cnt": 0,
+      "fav_cnt": 0,
+      "buy_cnt": 0,
+      "gmv": 0.0
+    },
+    "2017-11-17": {
+      "dau": 2,
+      "paying_user_cnt": 0,
+      "order_cnt": 0,
+      "action_cnt": 5,
+      "pv_cnt": 5,
+      "cart_cnt": 0,
+      "fav_cnt": 0,
+      "buy_cnt": 0,
+      "gmv": 0.0
+    },
+    "2017-11-18": {
+      "dau": 4,
+      "paying_user_cnt": 0,
+      "order_cnt": 0,
+      "action_cnt": 4,
+      "pv_cnt": 4,
+      "cart_cnt": 0,
+      "fav_cnt": 0,
+      "buy_cnt": 0,
+      "gmv": 0.0
+    },
+    "2017-11-19": {
+      "dau": 5,
+      "paying_user_cnt": 0,
+      "order_cnt": 0,
+      "action_cnt": 5,
+      "pv_cnt": 5,
+      "cart_cnt": 0,
+      "fav_cnt": 0,
+      "buy_cnt": 0,
+      "gmv": 0.0
+    },
+    "2017-11-20": {
+      "dau": 1,
+      "paying_user_cnt": 0,
+      "order_cnt": 0,
+      "action_cnt": 1,
+      "pv_cnt": 1,
+      "cart_cnt": 0,
+      "fav_cnt": 0,
+      "buy_cnt": 0,
+      "gmv": 0.0
+    },
+    "2017-11-21": {
+      "dau": 10,
+      "paying_user_cnt": 0,
+      "order_cnt": 0,
+      "action_cnt": 12,
+      "pv_cnt": 12,
+      "cart_cnt": 0,
+      "fav_cnt": 0,
+      "buy_cnt": 0,
+      "gmv": 0.0
+    },
+    "2017-11-22": {
+      "dau": 10,
+      "paying_user_cnt": 0,
+      "order_cnt": 0,
+      "action_cnt": 15,
+      "pv_cnt": 15,
+      "cart_cnt": 0,
+      "fav_cnt": 0,
+      "buy_cnt": 0,
+      "gmv": 0.0
+    },
+    "2017-11-23": {
+      "dau": 33,
+      "paying_user_cnt": 0,
+      "order_cnt": 0,
+      "action_cnt": 47,
+      "pv_cnt": 47,
+      "cart_cnt": 0,
+      "fav_cnt": 0,
+      "buy_cnt": 0,
+      "gmv": 0.0
+    },
+    "2017-11-24": {
+      "dau": 1949,
+      "paying_user_cnt": 138,
+      "order_cnt": 193,
+      "action_cnt": 12983,
+      "pv_cnt": 11739,
+      "cart_cnt": 686,
+      "fav_cnt": 365,
+      "buy_cnt": 193,
+      "gmv": 55576.0
+    },
+    "2017-11-25": {
+      "dau": 7308,
+      "paying_user_cnt": 1362,
+      "order_cnt": 2043,
+      "action_cnt": 110224,
+      "pv_cnt": 99250,
+      "cart_cnt": 6010,
+      "fav_cnt": 2921,
+      "buy_cnt": 2043,
+      "gmv": 556190.0
+    },
+    "2017-11-26": {
+      "dau": 7461,
+      "paying_user_cnt": 1440,
+      "order_cnt": 2222,
+      "action_cnt": 110540,
+      "pv_cnt": 99051,
+      "cart_cnt": 6092,
+      "fav_cnt": 3175,
+      "buy_cnt": 2222,
+      "gmv": 607871.0
+    },
+    "2017-11-27": {
+      "dau": 7336,
+      "paying_user_cnt": 1446,
+      "order_cnt": 2281,
+      "action_cnt": 102268,
+      "pv_cnt": 91435,
+      "cart_cnt": 5610,
+      "fav_cnt": 2942,
+      "buy_cnt": 2281,
+      "gmv": 630964.0
+    },
+    "2017-11-28": {
+      "dau": 7338,
+      "paying_user_cnt": 1446,
+      "order_cnt": 2276,
+      "action_cnt": 104414,
+      "pv_cnt": 93397,
+      "cart_cnt": 5807,
+      "fav_cnt": 2934,
+      "buy_cnt": 2276,
+      "gmv": 612013.0
+    },
+    "2017-11-29": {
+      "dau": 7467,
+      "paying_user_cnt": 1543,
+      "order_cnt": 2407,
+      "action_cnt": 107394,
+      "pv_cnt": 96026,
+      "cart_cnt": 5814,
+      "fav_cnt": 3147,
+      "buy_cnt": 2407,
+      "gmv": 649949.0
+    },
+    "2017-11-30": {
+      "dau": 7576,
+      "paying_user_cnt": 1563,
+      "order_cnt": 2413,
+      "action_cnt": 110668,
+      "pv_cnt": 99303,
+      "cart_cnt": 5956,
+      "fav_cnt": 2996,
+      "buy_cnt": 2413,
+      "gmv": 660692.0
+    },
+    "2017-12-01": {
+      "dau": 7759,
+      "paying_user_cnt": 1518,
+      "order_cnt": 2299,
+      "action_cnt": 117581,
+      "pv_cnt": 105481,
+      "cart_cnt": 6600,
+      "fav_cnt": 3201,
+      "buy_cnt": 2299,
+      "gmv": 634334.0
+    },
+    "2017-12-02": {
+      "dau": 9754,
+      "paying_user_cnt": 1806,
+      "order_cnt": 2671,
+      "action_cnt": 146199,
+      "pv_cnt": 131197,
+      "cart_cnt": 8214,
+      "fav_cnt": 4117,
+      "buy_cnt": 2671,
+      "gmv": 736942.0
+    },
+    "2017-12-03": {
+      "dau": 9522,
+      "paying_user_cnt": 1727,
+      "order_cnt": 2510,
+      "action_cnt": 126191,
+      "pv_cnt": 113054,
+      "cart_cnt": 7072,
+      "fav_cnt": 3555,
+      "buy_cnt": 2510,
+      "gmv": 695041.0
+    }
+  }
+}
